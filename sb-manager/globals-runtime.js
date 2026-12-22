@@ -41321,7 +41321,7 @@ qe();
 var cB = P(Yn(), 1), dn = P(sB(), 1);
 
 // src/manager-api/version.ts
-var lB = "8.6.19";
+var lB = "8.6.20";
 
 // src/manager-api/modules/versions.ts
 var { VERSIONCHECK: E1e } = z, uB = (0, cB.default)(1)(() => {
