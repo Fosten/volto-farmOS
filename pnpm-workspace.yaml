@@ -6,3 +6,5 @@ configDependencies:
   '@plone/pnpm-plugin-volto': ^19.9.0
 minimumReleaseAgeExclude:
   - '@plone/pnpm-plugin-volto'
+allowBuilds:
+  "farmos@https://codeload.github.com/Fosten/farmOS.js/tar.gz/87deb8358949db7e3486086276b7e90eb22c4b58": true
